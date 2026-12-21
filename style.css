@@ -5,3 +5,4 @@
 
 #fx{position:fixed;inset:0;pointer-events:none;z-index:3}#actions{grid-template-columns:repeat(3,72px);gap:6px}#actions button{background:#263b2de8;border:2px solid #b9d58b;border-radius:12px;font-weight:bold;min-height:40px}#punch,#stone,#trap{background:#754725!important}#start details{max-width:340px;font-size:13px}#start{place-content:safe center;overflow:auto}#hud{background:#10171099;padding:8px;border-radius:10px;max-width:65%}
 #directory{display:grid;gap:5px;max-height:160px;overflow:auto;touch-action:pan-y}#rooms{display:grid;gap:4px;overflow:auto;touch-action:pan-y}#start{align-content:start;justify-content:center}#directory button{font-size:12px;letter-spacing:0;padding:7px}#start input[type=hidden]{display:none}
+#lobbyBar{position:fixed;top:8px;left:8px;z-index:8;background:#17251cdd;padding:10px;border-radius:12px;display:grid;gap:5px;max-width:65%}#shop{display:grid;gap:5px}#wallet{color:#ffdc65;font-weight:bold}

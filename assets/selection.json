@@ -1,0 +1,31 @@
+{
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "instructions": "Import each original GLB once. Duplicate or instance it according to its copies value.",
+  "models": [
+    {
+      "name": "Bigfoot Sasquatch Creature",
+      "file": "bigfoot-sasquatch-creature.glb",
+      "copies": 1,
+      "trianglesPerOriginal": 19058,
+      "source": "https://mint.gg/free-3d-models/bigfoot-sasquatch-creature",
+      "glbUrl": "https://mint.gg/api/free-models/bigfoot-sasquatch-creature"
+    },
+    {
+      "name": "Forest Troll",
+      "file": "forest-troll.glb",
+      "copies": 1,
+      "trianglesPerOriginal": 18716,
+      "source": "https://mint.gg/free-3d-models/forest-troll",
+      "glbUrl": "https://mint.gg/api/free-models/forest-troll"
+    },
+    {
+      "name": "Giant Kaiju Monster",
+      "file": "giant-kaiju-monster.glb",
+      "copies": 1,
+      "trianglesPerOriginal": 18922,
+      "source": "https://mint.gg/free-3d-models/giant-kaiju-monster",
+      "glbUrl": "https://mint.gg/api/free-models/giant-kaiju-monster"
+    }
+  ]
+}
